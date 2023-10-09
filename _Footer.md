@@ -14,4 +14,6 @@ girasoles:son la segunda planta y productoras de sol son y tienen un paquete de 
 
 logo
 ![SPOILER_70EF313C-FE7E-41BD-B2CA-A662DC8B74A1](https://github.com/dragonpvz/p/assets/122637638/82b9f113-1da6-4d12-9e11-a43a617d06e0)
+tambien sera menu y este sera el boton para jugar
+![431_sin_titulo_20230217004345](https://github.com/dragonpvz/p/assets/122637638/4f54ab40-1aa4-4e3f-af49-512c1197cf93)
 
